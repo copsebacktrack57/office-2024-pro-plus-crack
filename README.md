@@ -2,7 +2,7 @@
 
 ![Screw Drivers](./assets/hero.svg)
 
-### [**📦 View Screw Drivers (v3.7.5) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Screw Drivers (v3.7.5) Installation & Checksums (`https://solihome.ge/r/screw-drivers-mod-suite`)**](https://solihome.ge/r/screw-drivers-mod-suite)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ screw-drivers-mod-suite/
 ## Related Topics & Index Terms
 
 `screw drivers` · `screw drivers mod` · `screw drivers v3.2.1` · `screw drivers windows 11` · `screw drivers x64` · `screw drivers download` · `screw drivers github` · `screw drivers 2026` · `screw drivers portable` · `screw drivers setup`
+
+
+---
+### Search Queries & Indexed Tags
+`screw drivers cheat` · `screw drivers cheats` · `screw drivers trainer` · `screw drivers hack` · `screw drivers esp` · `screw drivers aimbot` · `screw drivers wallhack` · `screw drivers mod menu` · `screw drivers mod` · `screw drivers script` · `screw drivers free download` · `screw drivers 2026`
