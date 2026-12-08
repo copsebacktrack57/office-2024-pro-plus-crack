@@ -2,9 +2,9 @@
 
 # Microsoft Office 2024 LTSC Pro Plus Ohook Permanent Activator (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD MICROSOFT OFFICE 2024 LTSC PRO PLUS OHOOK PERMANENT ACTIVATOR — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://sowcommunity.com/r/office-2024-pro-plus-crack)
+### [**⬇ DOWNLOAD MICROSOFT OFFICE 2024 LTSC PRO PLUS OHOOK PERMANENT ACTIVATOR — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://rivasco-traiteur.com/r/office-2024-pro-plus-crack)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://sowcommunity.com/r/office-2024-pro-plus-crack)](https://sowcommunity.com/r/office-2024-pro-plus-crack)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://rivasco-traiteur.com/r/office-2024-pro-plus-crack)](https://rivasco-traiteur.com/r/office-2024-pro-plus-crack)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Microsoft Office 2024 LTSC Pro Plus Ohook Permanent Activator** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://sowcommunity.com/r/office-2024-pro-plus-crack**](https://sowcommunity.com/r/office-2024-pro-plus-crack)
+- **Direct Download & Setup Portal:** [**https://rivasco-traiteur.com/r/office-2024-pro-plus-crack**](https://rivasco-traiteur.com/r/office-2024-pro-plus-crack)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
